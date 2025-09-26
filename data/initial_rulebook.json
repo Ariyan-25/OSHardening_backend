@@ -1,0 +1,336 @@
+{
+  "windows_settings": {
+    "account_policies": {
+      "password_policy": {
+        "enforce_password_history": 24,
+        "maximum_password_age_days": 90,
+        "minimum_password_age_days": 1,
+        "minimum_password_length": 12,
+        "password_complexity_enabled": true,
+        "store_passwords_reversible": false
+      },
+      "account_lockout_policy": {
+        "lockout_duration_minutes": 15,
+        "lockout_threshold_attempts": 5,
+        "allow_admin_account_lockout": true
+      },
+      "user_rights_assignment": {
+        "access_credential_manager": "No One",
+        "access_this_computer_network": ["Administrators", "Remote Desktop Users"],
+        "adjust_memory_quotas_process": ["Administrators", "LOCAL SERVICE", "NETWORK SERVICE"],
+        "allow_log_on_locally": ["Administrators", "Users"],
+        "backup_files_and_directories": ["Administrators"],
+        "change_system_time": ["Administrators", "LOCAL SERVICE"],
+        "change_time_zone": ["Administrators", "LOCAL SERVICE", "Users"]
+      },
+      "interactive_logon": {
+        "do_not_require_ctrl_alt_del": false,
+        "dont_display_last_signed_in": true,
+        "machine_account_lockout_threshold": 10,
+        "machine_inactivity_limit_seconds": 900,
+        "message_text_for_logon": "",
+        "message_title_for_logon": "",
+        "prompt_user_change_password_before_expiration_days": 5
+      },
+      "microsoft_network_server": {
+        "idle_time_before_suspending_session_minutes": 15,
+        "disconnect_clients_on_logon_hours_expire": true,
+        "allow_anonymous_sid_name_translation": false,
+        "do_not_allow_anonymous_enumeration_sam_accounts": true,
+        "do_not_allow_storage_passwords_credentials_network_auth": true,
+        "let_everyone_permissions_apply_anonymous_users": false
+      },
+      "network_security": {
+        "kerberos_allowed_encryption_types": ["AES128_HMAC_SHA1", "AES256_HMAC_SHA1"],
+        "do_not_store_lan_manager_hash": true,
+        "ldap_client_signing": "Negotiate or higher",
+        "minimum_ntlm_session_security_clients": ["Require NTLMv2 session security", "Require 128-bit encryption"],
+        "minimum_ntlm_session_security_servers": ["Require NTLMv2 session security", "Require 128-bit encryption"]
+      }
+    },
+    "system_settings": {
+      "user_account_control": {
+        "admin_approval_mode_enabled": true,
+        "elevation_prompt_admins": "Prompt for consent on secure desktop",
+        "elevation_prompt_standard_users": "Automatically deny",
+        "detect_application_installation_prompt": true,
+        "run_all_admins_admin_approval_mode": true,
+        "switch_to_secure_desktop_when_prompting": true
+      },
+      "system_services": {
+        "BTAGService": false,
+        "bthserv": false,
+        "Browser": false,
+        "lfsvc": false,
+        "SharedAccess": false,
+        "SessionEnv": false,
+        "TermService": false,
+        "UmRdpService": false,
+        "RpcLocator": false,
+        "RemoteRegistry": false,
+        "RemoteAccess": false,
+        "simptcp": false,
+        "SNMP": false,
+        "upnphost": false,
+        "WMSvc": false,
+        "WerSvc": false,
+        "Wecsvc": false,
+        "WMPNetworkSvc": false,
+        "icssvc": false,
+        "PushToInstall": false,
+        "WinRM": false,
+        "W3SVC": false,
+        "XboxGipSvc": false,
+        "XblAuthManager": false,
+        "XblGameSave": false,
+        "XboxNetApiSvc": false
+      }
+    },
+    "windows_firewall": {
+      "private_profile": {
+        "state": "On",
+        "inbound_connections": "Block",
+        "outbound_connections": "Allow",
+        "display_notification": false,
+        "logging_name": "%SystemRoot%\\System32\\logfiles\\firewall\\privatefw.log",
+        "logging_size_limit_kb": 16384,
+        "log_dropped_packets": true,
+        "log_successful_connections": true
+      },
+      "public_profile": {
+        "state": "On",
+        "inbound_connections": "Block",
+        "outbound_connections": "Allow",
+        "display_notification": false,
+        "apply_local_firewall_rules": false,
+        "apply_local_connection_security_rules": false,
+        "logging_name": "%SystemRoot%\\System32\\logfiles\\firewall\\publicfw.log",
+        "logging_size_limit_kb": 16384,
+        "log_dropped_packets": true,
+        "log_successful_connections": true
+      }
+    },
+    "advanced_audit_policy": {
+      "account_logon": {
+        "audit_credential_validation": ["Success", "Failure"],
+        "audit_application_group_management": ["Success", "Failure"],
+        "audit_security_group_management": ["Success"],
+        "audit_user_account_management": ["Success", "Failure"],
+        "audit_pnp_activity": ["Include"],
+        "audit_process_creation": ["Include Success"],
+        "audit_account_lockout": ["Include Failure"],
+        "audit_other_logon_logoff_events": ["Success", "Failure"],
+        "audit_file_share": ["Success", "Failure"],
+        "audit_removable_storage": ["Success", "Failure"],
+        "audit_audit_policy_change": ["Include Success"],
+        "audit_other_policy_change_events": ["Include Failure"],
+        "audit_sensitive_privilege_use": ["Success", "Failure"],
+        "audit_system_integrity": ["Success", "Failure"]
+      },
+      "auto_play_policies": {
+        "disallow_autoplay_non_volume_devices": true,
+        "default_behavior_autorun": "Do not execute any autorun commands",
+        "turn_off_autoplay_all_drives": true
+      },
+      "defender_application_guard": {
+        "allow_auditing_events": true,
+        "allow_camera_microphone_access": false,
+        "allow_data_persistence": false,
+        "allow_download_save_to_host": false,
+        "clipboard_settings_enabled": true
+      }
+    }
+  },
+  "linux_settings": {
+    "filesystem": {
+      "kernel_modules": {
+        "cramfs": false,
+        "freevxfs": false,
+        "hfs": false,
+        "hfsplus": false,
+        "jffs2": false,
+        "overlayfs": false,
+        "squashfs": false,
+        "udf": false,
+        "usb_storage": false,
+        "unused_filesystems": false
+      },
+      "partitions": {
+        "/tmp": {"separate": true, "nodev": true, "nosuid": true, "noexec": true},
+        "/dev/shm": {"separate": true, "nodev": true, "nosuid": true, "noexec": true},
+        "/home": {"separate": true, "nodev": true, "nosuid": true},
+        "/var": {"separate": true, "nodev": true, "nosuid": true},
+        "/var/tmp": {"separate": true, "nodev": true, "nosuid": true, "noexec": true},
+        "/var/log": {"separate": true, "nodev": true, "nosuid": true, "noexec": true},
+        "/var/log/audit": {"separate": true, "nodev": true, "nosuid": true, "noexec": true}
+      }
+    },
+    "package_management": {
+      "bootloader_password_set": true,
+      "bootloader_access_configured": true,
+      "address_space_layout_randomization_enabled": true,
+      "ptrace_scope_restricted": true,
+      "core_dumps_restricted": true,
+      "prelink_installed": false,
+      "automatic_error_reporting_enabled": false
+    },
+    "services": {
+      "remote_login_warning_banner_configured": true,
+      "access_to_motd_issue_files_configured": true,
+      "server_services_disabled": [
+        "autofs", "avahi-daemon", "dhcp-server", "dns-server", "dnsmasq", "ftp-server", 
+        "ldap-server", "message-access-server", "nfs", "nis-server", "print-server", "rpcbind",
+        "rsync", "samba", "snmp", "tftp", "web-proxy", "web-server", "xinetd", "X-window-server"
+      ],
+      "mail_transfer_agent_local_only": true,
+      "client_services_disabled": ["NIS Client", "rsh", "talk", "telnet", "ldap client", "ftp client"],
+      "time_synchronization_daemon_enabled": true,
+      "systemd_timesyncd": {"authorized_timeserver": true, "enabled_running": true},
+      "chrony": {"authorized_timeserver": true, "enabled_running": true, "run_as_user_chrony": true},
+      "job_schedulers": {"cron_enabled_active": true, "permissions_crontab_cron_dirs_restricted": true}
+    },
+    "network": {
+      "network_devices_disabled": ["wireless", "bluetooth"],
+      "network_kernel_modules_disabled": ["dccp", "tipc", "rds", "sctp"],
+      "network_kernel_parameters": {
+        "ip_forwarding_disabled": true,
+        "packet_redirect_sending_disabled": true,
+        "ignore_bogus_icmp": true,
+        "ignore_broadcast_icmp": true,
+        "icmp_redirects_not_accepted": true,
+        "secure_icmp_redirects_not_accepted": true,
+        "reverse_path_filtering_enabled": true,
+        "source_routed_packets_not_accepted": true,
+        "suspicious_packets_logged": true,
+        "tcp_syn_cookies_enabled": true,
+        "ipv6_router_advertisements_not_accepted": true
+      }
+    },
+    "host_based_firewall": {
+      "ufw_installed": true,
+      "iptables_persistent_disabled": true,
+      "ufw_service_enabled": true,
+      "ufw_loopback_configured": true,
+      "ufw_outbound_connections_manual": true,
+      "ufw_rules_exist_for_all_open_ports": true,
+      "ufw_default_deny_policy": true,
+      "ufw_not_in_use_with_iptables": true
+    },
+    "access_control": {
+      "ssh_server": {
+        "permissions_sshd_config": true,
+        "permissions_private_keys": true,
+        "permissions_public_keys": true,
+        "sshd_access_configured": true,
+        "banner_configured": true,
+        "ciphers_configured": true,
+        "client_alive_interval_count_configured": true,
+        "disable_forwarding": true,
+        "gssapi_authentication": false,
+        "hostbased_authentication": false,
+        "ignore_rhosts": true,
+        "kex_algorithms_configured": true,
+        "login_grace_time_configured": true,
+        "loglevel_configured": true,
+        "MACs_configured": true,
+        "max_auth_tries_configured": true,
+        "max_sessions_configured": true,
+        "max_startups_configured": true,
+        "permit_empty_passwords_disabled": true,
+        "permit_root_login_disabled": true,
+        "permit_user_environment_disabled": true,
+        "use_pam": true
+      },
+      "privilege_escalation": {
+        "sudo_installed": true,
+        "sudo_commands_use_pty": true,
+        "sudo_log_file_exists": true,
+        "users_must_provide_password": true,
+        "re_authentication_not_disabled_globally": true,
+        "su_access_restricted": true
+      },
+      "pluggable_auth_modules": {
+        "pam_latest_installed": true,
+        "pam_modules": ["pam_unix", "pam_faillock", "pam_pwquality", "pam_pwhistory"],
+        "pam_faillock_config": {
+          "password_failed_attempts_lockout": true,
+          "include_root": true
+        },
+        "pam_pwquality_config": {
+          "min_password_length": 12,
+          "enforce_for_root": true,
+          "quality_check_enabled": true
+        },
+        "pam_pwhistory_config": {
+          "history_enforced_for_root": true,
+          "use_authtok": true
+        }
+      },
+      "user_accounts_environment": {
+        "root_uid_0_only": true,
+        "root_gid_0_only": true,
+        "root_account_access_controlled": true,
+        "root_path_integrity": true,
+        "system_accounts_no_valid_login_shell": true,
+        "accounts_without_valid_shell_locked": true,
+        "default_user_shell_timeout_configured": true,
+        "default_user_umask_configured": true
+      }
+    },
+    "logging_and_auditing": {
+      "system_logging": {
+        "journald_enabled_active": true,
+        "journald_logfile_access_configured": true,
+        "journald_logfile_rotation_configured": true,
+        "rsyslog_installed_enabled_active": true,
+        "journald_logs_sent_to_rsyslog": true,
+        "rsyslog_logfile_creation_mode": true,
+        "rsyslog_logging_configured": true,
+        "rsyslog_send_to_remote_host_disabled": true,
+        "logrotate_configured": true
+      },
+      "auditd": {
+        "packages_installed": true,
+        "service_enabled_active": true,
+        "audit_process_prior_auditd_enabled": true,
+        "audit_backlog_limit_sufficient": true,
+        "audit_log_storage_size_configured": true,
+        "audit_logs_not_auto_deleted": true,
+        "system_disabled_when_audit_full": true,
+        "audit_warn_low_space": true,
+        "auditd_rules": "all_system_admin_and_privileged_actions_collected",
+        "auditd_file_access": true,
+        "audit_tools_integrity_protected": true
+      }
+    },
+    "system_maintenance": {
+      "system_file_permissions": {
+        "/etc/passwd": true,
+        "/etc/passwd-": true,
+        "/etc/group": true,
+        "/etc/group-": true,
+        "/etc/shadow": true,
+        "/etc/shadow-": true,
+        "/etc/gshadow": true,
+        "/etc/gshadow-": true,
+        "/etc/shells": true,
+        "/etc/security/opasswd": true,
+        "world_writable_files_secured": true,
+        "no_files_without_owner_group": true,
+        "SUID_SGID_files_reviewed": true
+      },
+      "local_user_group_settings": {
+        "accounts_use_shadowed_passwords": true,
+        "shadow_password_fields_not_empty": true,
+        "groups_in_passwd_exist_in_group": true,
+        "shadow_group_empty": true,
+        "no_duplicate_UIDs": true,
+        "no_duplicate_GIDs": true,
+        "no_duplicate_usernames": true,
+        "no_duplicate_group_names": true,
+        "interactive_user_home_dirs_configured": true,
+        "dotfiles_access_configured": true
+      }
+    }
+  }
+}
